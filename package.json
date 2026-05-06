@@ -1,0 +1,29 @@
+{
+  "name": "dt-managed-write-mcp",
+  "version": "0.0.1",
+  "description": "MCP server that applies remediations to Dynatrace Managed via Settings 2.0 writes. Write-only counterpart to dt-managed-ahr-mcp.",
+  "private": true,
+  "type": "module",
+  "bin": {
+    "dt-managed-write-mcp": "dist/server.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/server.js",
+    "dev": "tsc --watch",
+    "typecheck": "tsc --noEmit"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.4",
+    "undici": "^6.21.0",
+    "zod": "^3.23.8"
+  },
+  "devDependencies": {
+    "@types/node": "^22.9.0",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.2"
+  }
+}

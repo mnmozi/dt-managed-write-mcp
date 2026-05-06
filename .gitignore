@@ -1,0 +1,17 @@
+node_modules/
+dist/
+.cache/
+.audit/
+*.log
+
+# Tokens — never commit
+*.token
+.dt-token
+.env
+.env.*
+!.env.example
+
+# Editor / OS
+.DS_Store
+.idea/
+.vscode/
